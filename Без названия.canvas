@@ -1,6 +1,10 @@
 {
 	"nodes":[
-		{"id":"c5a0446e14ff3efa","x":-740,"y":-300,"width":557,"height":184,"color":"6","type":"file","file":"obsidian/типы данных python.md"}
+		{"id":"c5a0446e14ff3efa","x":-680,"y":-300,"width":600,"height":200,"color":"6","type":"file","file":"obsidian/типы данных python.md"},
+		{"id":"5e9f42da7ad176fb","x":-716,"y":-36,"width":336,"height":196,"color":"4","type":"text","text":"# комментарии \n---\n/# однострочный комментарий\n/ \"\"\"\"\"\" многострочный комментарий "},
+		{"id":"e20d41217e453fc7","x":-320,"y":-36,"width":383,"height":196,"type":"text","text":"# конкотенация строк"}
 	],
-	"edges":[]
+	"edges":[
+		{"id":"6f469d581aac4c48","fromNode":"c5a0446e14ff3efa","fromSide":"bottom","toNode":"5e9f42da7ad176fb","toSide":"top"}
+	]
 }
