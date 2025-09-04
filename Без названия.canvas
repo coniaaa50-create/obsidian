@@ -1,11 +1,16 @@
 {
 	"nodes":[
-		{"id":"c5a0446e14ff3efa","x":-680,"y":-300,"width":600,"height":200,"color":"6","type":"file","file":"obsidian/типы данных python.md"},
-		{"id":"5e9f42da7ad176fb","x":-716,"y":-36,"width":336,"height":196,"color":"4","type":"text","text":"# комментарии \n---\n/# однострочный комментарий\n/ \"\"\"\"\"\" многострочный комментарий "},
-		{"id":"e20d41217e453fc7","x":-320,"y":-36,"width":340,"height":256,"color":"3","type":"text","text":"# конкотенация строк\n ---\nname = \"Eblaan\"\n\nprint(\"Привет, \" +name)\n\n/#хуйня ебанная\n "}
+		{"id":"c5a0446e14ff3efa","type":"file","file":"obsidian/типы данных python.md","x":-680,"y":-300,"width":600,"height":200,"color":"6"},
+		{"id":"5e9f42da7ad176fb","type":"text","text":"# комментарии \n---\n/# однострочный комментарий\n/ \"\"\"\"\"\" многострочный комментарий ","x":-716,"y":-36,"width":336,"height":196,"color":"4"},
+		{"id":"e20d41217e453fc7","type":"text","text":"# конкотенация строк\n ---\nname = \"Eblaan\"\n\nprint(\"Привет, \" +name + \"!\")\n\n/#хуйня ебанная\n ","x":-320,"y":-36,"width":340,"height":256,"color":"3"},
+		{"id":"38471fc9fb9de7b8","type":"text","text":"# тайп кастинг\n---\nname = \"Eblaan\"\n\nprint(\"Привет, \" +name + \"!\")\n\n #хуйня ебанная\n\nsum = 100.5\n\n#str\n\n  \n\nprint( \"у вас на счету: \" + str (sum) )\n\n","x":20,"y":-680,"width":520,"height":440,"color":"1"},
+		{"id":"78e2b28bbd01781e","x":-515,"y":-880,"width":435,"height":289,"color":"5","type":"text","text":"# экранирование\n---\nprint(\"вот код \\\"11041\\\" \")\nprint('вот код \"11041\"') \nразличие в том что с одинарными кавычками код будет работать, а если ставить по две кавычки без \\, то код не будет считаться завершённым"},
+		{"id":"9e8eed5452b73efe","x":-1080,"y":-735,"width":530,"height":275,"type":"text","text":"# управляющие(спец) символы\n---\n/n\n"}
 	],
 	"edges":[
 		{"id":"6f469d581aac4c48","fromNode":"c5a0446e14ff3efa","fromSide":"bottom","toNode":"5e9f42da7ad176fb","toSide":"top"},
-		{"id":"9519a6b5dc559e40","fromNode":"c5a0446e14ff3efa","fromSide":"bottom","toNode":"e20d41217e453fc7","toSide":"top"}
+		{"id":"9519a6b5dc559e40","fromNode":"c5a0446e14ff3efa","fromSide":"bottom","toNode":"e20d41217e453fc7","toSide":"top"},
+		{"id":"efc6b9d0723fc172","fromNode":"38471fc9fb9de7b8","fromSide":"left","toNode":"c5a0446e14ff3efa","toSide":"right"},
+		{"id":"4a849ef255b999a9","fromNode":"78e2b28bbd01781e","fromSide":"bottom","toNode":"c5a0446e14ff3efa","toSide":"top"}
 	]
 }
